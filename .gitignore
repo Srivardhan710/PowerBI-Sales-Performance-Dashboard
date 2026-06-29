@@ -1,0 +1,26 @@
+# Office Temporary Files
+~$*.xlsx
+~$*.xls
+~$*.xlsm
+~$*.csv
+~$*.pbix
+~$*
+.~*
+
+# Power BI Desktop specific temporary / auto-recovery files
+*.tmp
+*.db
+*AutoRecovery*
+*.backup
+*.pbix.temp
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# User configuration (if Power BI project files are exported/unzipped)
+*.user
+*.pbix.user
+.tmp/
